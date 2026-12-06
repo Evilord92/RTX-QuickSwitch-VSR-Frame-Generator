@@ -12,7 +12,7 @@ Download [RTXQuickSwitch.exe for Windows x64](https://github.com/Evilord92/RTX-Q
 
 Tested on Windows 11 x64 with NVIDIA App installed, GeForce RTX 5070 Ti and Brave. VSR control uses the video-settings component installed by NVIDIA App. The frame-generation backend uses NVIDIA DLSS-G. NVIDIA lists single-frame generation (×2) on RTX 40/50 and multi-frame generation (×3/×4 here) on RTX 50. RTX 30 has no DLSS-G support. This project has been tested on RTX 5070 Ti only. [Hardware support](https://www.nvidia.com/en-us/geforce/graphics-cards/compare/).
 
-## По-русски
+## Русский
 
 Утилита включает улучшение видео VSR и генерацию промежуточных кадров одним кликом. Генератор обрабатывает активное окно Windows и подходит для совместимых браузеров, настольных видеоплееров и других приложений. Скачайте [RTXQuickSwitch.exe для Windows x64](https://github.com/Evilord92/RTX-QuickSwitch-VSR-Frame-Generator/releases/download/v0.1.0-beta/RTXQuickSwitch.exe) и запустите его. Программа появится в трее. Для переключения VSR нужна установленная NVIDIA App и совместимый драйвер.
 
