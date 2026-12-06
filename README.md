@@ -1,6 +1,6 @@
 # RTX QuickSwitch — VSR + Frame Generator
 
-Use one tray icon to toggle RTX Video Super Resolution (VSR) and make motion smoother with DLSS frame generation. The frame generator processes the active window through Windows capture, including compatible browsers, desktop video players and other applications. The interface is available in English and Russian.
+Tired of opening NVIDIA settings every time you want to turn RTX Video Super Resolution (VSR) on or off? Click the icon in the Windows system tray to toggle VSR. For smoother motion, you can also enable DLSS frame generation for the active window in compatible browsers, video players and other apps. The interface is available in English and Russian.
 
 ## Run the app
 
@@ -14,7 +14,9 @@ Tested on Windows 11 x64 with NVIDIA App installed, GeForce RTX 5070 Ti and Brav
 
 ## Русский
 
-Утилита включает улучшение видео VSR и генерацию промежуточных кадров одним кликом. Генератор обрабатывает активное окно Windows и подходит для совместимых браузеров, настольных видеоплееров и других приложений. Скачайте [RTXQuickSwitch.exe для Windows x64](https://github.com/Evilord92/RTX-QuickSwitch-VSR-Frame-Generator/releases/download/v0.1.0-beta/RTXQuickSwitch.exe) и запустите его. Программа появится в трее. Для переключения VSR нужна установленная NVIDIA App и совместимый драйвер.
+Надоело каждый раз открывать настройки NVIDIA, чтобы включить или выключить RTX Video Super Resolution (VSR)? Теперь достаточно одного клика по иконке в трее Windows. Если хочется более плавного движения, можно дополнительно включить генерацию кадров DLSS для активного окна — в совместимом браузере, видеоплеере или другом приложении.
+
+Скачайте [RTXQuickSwitch.exe для Windows x64](https://github.com/Evilord92/RTX-QuickSwitch-VSR-Frame-Generator/releases/download/v0.1.0-beta/RTXQuickSwitch.exe) и запустите его. Программа появится в трее. Для переключения VSR нужна установленная NVIDIA App и совместимый драйвер.
 
 Левый клик включает и выключает VSR. Правый клик открывает настройки. Чтобы одновременно включать генерацию, выберите **Генерация кадров → Включать вместе с VSR**, затем множитель или **Целевой FPS…**. Язык меняется через **Язык → Русский / English**. Настройки сохраняются после перезапуска. Компоненты генерации распаковываются автоматически в профиль пользователя.
 
